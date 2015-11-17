@@ -1,5 +1,7 @@
 		IInstance instance = new Instance();
-		instance.setTopicId(getResourcePath());
+		instance.setInstanceId(new Long(instanceId));
+		//instance.setTopicId(topicId);  //in case of finding by topicId
+
 		instance.select();
 
 		if(!instance.next()){
